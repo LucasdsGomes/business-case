@@ -4,6 +4,8 @@ Dashboard interativo desenvolvido em **Python + Streamlit** para avaliação da 
 
 O projeto simula um cenário real de análise de dados empresarial, focando não apenas em métricas, mas também na **confiabilidade do dataset**, algo crítico em ambientes corporativos.
 
+https://github.com/user-attachments/assets/6eb595ce-1ad4-4c44-a400-1384eb9a7978
+
 ---
 
 ## 🚀 Funcionalidades
