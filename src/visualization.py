@@ -1,9 +1,10 @@
-def dataset_overview(df) -> dict:
-    overview = {
-        "num_rows": df.shape[0],
-        "num_columns": df.shape[1],
-        "column_names": df.columns.tolist(),
-        "missing_values": df.isnull().sum().to_dict(),
-        "data_types": df.dtypes.astype(str).to_dict(),
+def dataset_overview(df):
+    return {
+        "Número de linhas": df.shape[0],
+        "Número de colunas": df.shape[1],
+        "Colunas": list(df.columns),
+        "Colunas Numéricas": list(df.select_dtypes(include="number").columns),
+        "Percentual de valores faltantes": (
+            df.isnull().mean() * 100
+        ).round(2).to_dict()
     }
-    return overview

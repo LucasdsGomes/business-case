@@ -1,4 +1,4 @@
-date,product,customer_id,category,quantity,price,channel
+date,product,customer,category,quantity,price,channel
 2024-01-05,Notebook Pro 15,Alice,Electronics,1,4500.0,Online
 2024-01-06,Mouse Wireless,Bob,Accessories,,120.0,Online
 invalid-date,Keyboard Mechanical,Carol,Accessories,1,350.0,Store
