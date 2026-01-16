@@ -1,0 +1,15 @@
+date,product,customer,category,quantity,price,revenue,channel
+2024-01-05,Notebook Pro 15,Alice,Electronics,1,4500.0,4500.0,Online
+2024-01-06,Mouse Wireless,Bob,Accessories,2,120.0,240.0,Online
+2024-01-07,Keyboard Mechanical,Carol,Accessories,1,350.0,350.0,Store
+2024-02-02,Notebook Pro 15,Daniel,Electronics,1,4500.0,4500.0,Store
+2024-02-05,Monitor 27,Alice,Electronics,1,1800.0,1800.0,Online
+2024-02-10,Mouse Wireless,Eve,Accessories,3,120.0,360.0,Store
+2024-03-01,Notebook Air 13,Frank,Electronics,1,3800.0,3800.0,Online
+2024-03-03,Keyboard Mechanical,Bob,Accessories,2,350.0,700.0,Online
+2024-03-08,Monitor 27,Carol,Electronics,1,1800.0,1800.0,Store
+2024-03-15,Notebook Pro 15,Alice,Electronics,1,4500.0,4500.0,Online
+2024-04-02,Notebook Air 13,Daniel,Electronics,1,3800.0,3800.0,Store
+2024-04-05,Mouse Wireless,Frank,Accessories,4,120.0,480.0,Online
+2024-04-10,Monitor 27,Eve,Electronics,1,1800.0,1800.0,Online
+2024-04-15,Keyboard Mechanical,Alice,Accessories,1,350.0,350.0,Store

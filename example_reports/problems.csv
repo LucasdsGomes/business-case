@@ -1,0 +1,11 @@
+date,product,customer_id,category,quantity,price,channel
+2024-01-05,Notebook Pro 15,Alice,Electronics,1,4500.0,Online
+2024-01-06,Mouse Wireless,Bob,Accessories,,120.0,Online
+invalid-date,Keyboard Mechanical,Carol,Accessories,1,350.0,Store
+2024-02-02,Notebook Pro 15,,Electronics,1,4500.0,Store
+2099-03-01,Notebook Air 13,Frank,Electronics,1,3800.0,Online
+2024-02-10,Mouse Wireless,Eve,Accessories,3,0,Store
+2024-03-01,Notebook Air 13,Frank,Electronics,1,3800.0,Online
+2024-03-03,Keyboard Mechanical,Bob,Accessories,2,350.0,Online
+2024-03-08,Monitor 27,Carol,Electronics,1,1800.0,Store
+2024-03-15,Notebook Pro 15,Alice,Electronics,1,45000.0,Online
